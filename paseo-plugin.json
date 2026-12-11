@@ -7,6 +7,6 @@
     "assets/screenshot.png"
   ],
   "requirements": {
-    "paseo": ">=0.16.1 <0.21.0"
+    "paseo": ">=0.16.1 <0.22.0"
   }
 }
